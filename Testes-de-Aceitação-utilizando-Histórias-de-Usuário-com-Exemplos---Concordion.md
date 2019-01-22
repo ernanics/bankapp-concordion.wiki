@@ -31,3 +31,5 @@ Abra em um navegador o outputfile para ver o resultado do teste.
 
 **Passo 3 - Codificação do Glue Code**
 * Quando você executou os testes no Passo 2, o sistema retornou um erro de que os métodos do código de cola não estavam codificado. Então, implemente o glue code e execute os testes novamente. Faça ajustes até que todos os testes sejam executados com sucesso. Exemplos podem ser encontrados no branch "ConcordionEx001".
+
+Mais informações em: https://concordion.org/tutorial/java/html/
